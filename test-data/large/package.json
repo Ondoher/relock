@@ -145,7 +145,7 @@
     "gulp-replace": "0.5.4",
     "gulp-rev": "6.0.1",
     "gulp-rework": "johanblumenberg/gulp-rework#40fda810ab7af46fa710b4e189e1efef84f4ee14",
-    "gulp-sass": "3.1.0",
+    "gulp-sass": "6.0.1",
     "gulp-sourcemaps": "2.6.1",
     "gulp-stats": "0.0.3",
     "gulp-uglify": "1.4.1",
